@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import py_compile; py_compile.compile\\('traffic_light.py', doraise=True\\); print\\('Syntax OK'\\)\")"
+    ]
+  }
+}
